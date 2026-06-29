@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+
+  background:
+    linear-gradient(rgba(255, 182, 193, 0.25), rgba(255, 192, 203, 0.25)),
+    url("https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=1600");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.main-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-radius: 35px;
+  padding: 50px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(255, 105, 180, 0.3);
+}
+
+.hearts {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.title {
+  color: #e91e63;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 22px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.option-btn,
+.next-btn {
+  width: 100%;
+  padding: 16px;
+  margin: 10px 0;
+  border-radius: 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.option-btn {
+  border: 2px solid #ff69b4;
+  background: white;
+}
+
+.option-btn:hover {
+  background: #ffe4ef;
+}
+
+.next-btn {
+  border: none;
+  color: white;
+  background: linear-gradient(135deg, #ff4d94, #ff69b4);
+}
+
+.next-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.date-input {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 15px;
+  border: 2px solid #ff69b4;
+  margin: 20px 0;
+  box-sizing: border-box;
+}
+
+.result-box {
+  background: #fff0f5;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.result-box p {
+  margin: 12px 0;
+}
+
+.final-text {
+  font-size: 24px;
+  color: #e91e63;
+  font-weight: bold;
+}
+
+.love-text {
+  margin-top: 20px;
+  color: #ff1493;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.warning {
+  color: #e91e63;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 25px;
+    max-width: 95%;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+}
